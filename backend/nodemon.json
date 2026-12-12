@@ -1,0 +1,10 @@
+{
+  "watch": ["index.js", "src/"],
+  "ignore": [
+    "uploads/*",
+    "agent_media_store.json",
+    "*.json",
+    "*.log"
+  ],
+  "ext": "js,mjs,cjs"
+}
